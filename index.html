@@ -6,10 +6,10 @@
 <meta name="robots" content="noindex">
 <!-- Não vaza a URL (com o token) no header Referer para terceiros (Google Fonts, ViaCEP). -->
 <meta name="referrer" content="no-referrer">
-<title>Cadastro do aluno · Sua Van</title>
+<title>Cadastro do aluno · Suavan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
 <style>
   :root{
     --yellow400:#FACC15;--yellow500:#FFC500;
@@ -21,10 +21,14 @@
   body{margin:0;background:var(--gray50);color:var(--gray900);
     font-family:'Inter',-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.4}
   .wrap{max-width:480px;margin:0 auto;padding:20px 16px 48px}
-  .avatar{width:64px;height:64px;border-radius:50%;background:var(--yellow500);
-    display:flex;align-items:center;justify-content:center;margin:6px auto 14px}
-  .avatar svg{width:32px;height:32px}
-  h1{font-family:'Montserrat','Inter',sans-serif;font-size:22px;font-weight:700;text-align:center;margin:0 0 4px;color:var(--gray900)}
+  .logo{display:flex;align-items:center;justify-content:center;gap:9px;margin:6px auto 18px}
+  .logo-icon{width:40px;height:40px;border-radius:10px;background:var(--yellow500);
+    display:flex;align-items:center;justify-content:center}
+  .logo-icon svg{width:24px;height:24px}
+  .logo-name{font-family:'Special Gothic Expanded One','Inter',sans-serif;font-size:26px;line-height:1;
+    letter-spacing:-.02em;color:var(--gray900)}
+  .logo-name b{font-weight:400;color:#EFB300}
+  h1{font-family:'Special Gothic Expanded One','Inter',sans-serif;font-size:22px;font-weight:400;text-align:center;margin:0 0 4px;color:var(--gray900)}
   .sub{color:var(--gray500);text-align:center;font-size:13.5px;margin:0 0 18px}
   .vancard{display:flex;gap:12px;align-items:center;background:var(--cream);
     border:1px solid var(--yellow400);border-radius:12px;padding:14px;margin-bottom:6px}
@@ -85,7 +89,7 @@
 </head>
 <body>
 <div class="wrap">
-  <div class="avatar" id="topAvatar"></div>
+  <div class="logo" aria-label="Suavan"><div class="logo-icon" id="topAvatar"></div><span class="logo-name" aria-hidden="true">sua<b>van</b></span></div>
 
   <!-- Estados -->
   <div id="loading" class="msg"><div class="sub">Carregando…</div></div>
@@ -152,7 +156,7 @@
         <ul>
           <li>Coletamos nome do aluno, endereço de embarque e nome/telefone dos responsáveis.</li>
           <li>Não vendemos esses dados nem os usamos para publicidade.</li>
-          <li>Quando o motorista gera o recibo de uma mensalidade, o Sua Van guarda uma cópia,
+          <li>Quando o motorista gera o recibo de uma mensalidade, o Suavan guarda uma cópia,
               com o nome do aluno e o do responsável, até 31 de dezembro do 6º ano depois do
               ano do pagamento, mesmo que o aluno saia da van.</li>
           <li>Você pode pedir acesso, correção ou exclusão a qualquer momento pelo motorista
